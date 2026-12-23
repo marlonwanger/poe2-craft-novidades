@@ -1,9 +1,12 @@
 {
-  "versao": 15,
+  "versao": 16,
   "data": "2026-12-23",
   "novidades": [
-    "Aviso quando sai versão nova, e o número da versão em Ajustes",
-    "A lista do meta se atualiza sozinha",
-    "Melhorar antes de vender: runas, qualidade, catalisadores e Divine"
+    "Português e inglês: em Ajustes você escolhe o idioma da interface e, separado, o dos nomes de itens e mods",
+    "A interface começa em português e os nomes em inglês"
+  ],
+  "novidades_en": [
+    "Portuguese and English: in Settings you choose the interface language and, separately, the language of item and mod names",
+    "The interface starts in Portuguese and names in English"
   ]
 }
