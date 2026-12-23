@@ -1,12 +1,11 @@
 {
-  "versao": 16,
+  "versao": 17,
   "data": "2026-12-23",
   "novidades": [
-    "Português e inglês: em Ajustes você escolhe o idioma da interface e, separado, o dos nomes de itens e mods",
-    "A interface começa em português e os nomes em inglês"
+    "Atualizar agora: com um clique o app baixa a versão nova, confere e abre de novo. Esta é a última que você troca à mão"
   ],
   "novidades_en": [
-    "Portuguese and English: in Settings you choose the interface language and, separately, the language of item and mod names",
-    "The interface starts in Portuguese and names in English"
-  ]
+    "Update now: with one click the app downloads the new version, checks it and opens again. This is the last one you replace by hand"
+  ],
+  "assinatura": "052139b8e4c4b7b22b51e2a7adecea238a9c9dfa01eea356e69ae5c1de2a6ee42740cdc3ba1757b217c9594cfa95f789e0397b1e94f5c66f9b92225a5432920c"
 }
