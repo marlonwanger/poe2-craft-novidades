@@ -1,13 +1,16 @@
 {
-  "versao": 19,
-  "data": "2026-12-23",
+  "versao": 20,
+  "data": "2026-12-24",
   "novidades": [
-    "O F8 agora busca o item inteiro no trade: raridade, nível, dano por segundo, defesas, base, qualidade, encaixes e se é corrompido. Você marca o que entra",
-    "Craft difícil demais agora diz isso e aponta o alvo que mais pesa, em vez de mandar vender por milhões de ex"
+    "Dados do patch 1.0.1: amuletos novos, faixas novas em anéis e amuletos e chances ajustadas pelas notas do patch",
+    "Ossos em espadas, adagas e armadilhas agora contam os modificadores do Abismo, com os omens Sovereign, Liege e Blackblooded",
+    "O app avisa quando o jogo atualiza e os dados dele ficam para trás"
   ],
   "novidades_en": [
-    "F8 now searches the trade site for the whole item: rarity, item level, damage per second, defences, base, quality, sockets and whether it is corrupted. You tick what goes in",
-    "A craft that is too unlikely now says so and names the hardest target, instead of telling you to sell for millions of ex"
+    "Patch 1.0.1 data: new amulets, new ring and amulet ranges, and chances adjusted from the patch notes",
+    "Bones on swords, daggers and traps now count the Abyss modifiers, with the Sovereign, Liege and Blackblooded omens",
+    "The app warns you when the game updates and its data falls behind"
   ],
-  "assinatura": "b2528b406788b99a897e8e5cbf9b9ce3ee483d53f0436b00fb247ff502af9b441d26f4bed2fc75ec22df62dfc394d56ea039e44c6e40e67fce8d48d6ac6c0a0a"
+  "assinatura": "032adb08d2b00ef5aa5762cfff924209eda821f3408363bcf7a3d1f1a2804dc58c7cc9aa19a0d2eb83a3090dbac79f5e1a300482d58ff7bf5b105e78baed6800",
+  "jogo": ""
 }
