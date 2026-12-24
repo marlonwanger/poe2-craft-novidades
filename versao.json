@@ -1,11 +1,17 @@
 {
-  "versao": 17,
+  "versao": 18,
   "data": "2026-12-23",
   "novidades": [
-    "Atualizar agora: com um clique o app baixa a versão nova, confere e abre de novo. Esta é a última que você troca à mão"
+    "Chances muito mais próximas do jogo: o app agora usa os pesos estimados pela comunidade (poe2db). Craft de dano físico em arco, de nível de habilidade em amuleto e de dano elemental em anel ficou bem mais caro na conta: refaça as contas antigas.",
+    "Valores em ex, chaos ou div: escolha no rodapé, e digite preços em qualquer uma das três.",
+    "Omen of Catalysing Exaltation entrou no cálculo, para anéis, amuletos e joias.",
+    "Site novo de trade: se as buscas não abrirem, troque em Ajustes, Site de trade."
   ],
   "novidades_en": [
-    "Update now: with one click the app downloads the new version, checks it and opens again. This is the last one you replace by hand"
+    "Much more realistic chances: the app now uses the weights estimated by the community (poe2db). Physical bows, skill-level amulets and elemental damage rings are now much more expensive in the numbers: redo your old calculations.",
+    "Values in ex, chaos or div: choose it in the footer, and type prices in any of the three.",
+    "Omen of Catalysing Exaltation is now part of the calculation, for rings, amulets and jewels.",
+    "New trade site: if searches don't open, switch it in Settings, Trade site."
   ],
-  "assinatura": "052139b8e4c4b7b22b51e2a7adecea238a9c9dfa01eea356e69ae5c1de2a6ee42740cdc3ba1757b217c9594cfa95f789e0397b1e94f5c66f9b92225a5432920c"
+  "assinatura": "258486b623c10eb5eff3a0176e38999a44e05a23c23d3276aa30bc6c2dde2e140adbbc26415389d8c28c869897f0fc2b3617a8ab76154e932eb8d71b18d9cb05"
 }
