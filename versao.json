@@ -1,16 +1,18 @@
 {
-  "versao": 20,
+  "versao": 21,
   "data": "2026-12-24",
   "novidades": [
-    "Dados do patch 1.0.1: amuletos novos, faixas novas em anéis e amuletos e chances ajustadas pelas notas do patch",
-    "Ossos em espadas, adagas e armadilhas agora contam os modificadores do Abismo, com os omens Sovereign, Liege e Blackblooded",
-    "O app avisa quando o jogo atualiza e os dados dele ficam para trás"
+    "Craft em quatro etapas: Plano, Preço, Craft e Vender. O que fazer agora aparece no topo, sem rolar",
+    "O passo diz a ordem de uso: ative o omen, use o orbe, aperte F9 de novo",
+    "Menu mais curto: o meta fica em Ideias; bases e mods ficam em Consulta",
+    "Corrigido: o mesmo item podia ser anotado duas vezes no diário"
   ],
   "novidades_en": [
-    "Patch 1.0.1 data: new amulets, new ring and amulet ranges, and chances adjusted from the patch notes",
-    "Bones on swords, daggers and traps now count the Abyss modifiers, with the Sovereign, Liege and Blackblooded omens",
-    "The app warns you when the game updates and its data falls behind"
+    "Crafting in four steps: Plan, Price, Craft and Sell. What to do now shows at the top, no scrolling",
+    "Each step gives the order: activate the omen, use the orb, press F9 again",
+    "Shorter menu: the meta is under Ideas; bases and mods are under Lookup",
+    "Fixed: the same item could be added to the diary twice"
   ],
-  "assinatura": "032adb08d2b00ef5aa5762cfff924209eda821f3408363bcf7a3d1f1a2804dc58c7cc9aa19a0d2eb83a3090dbac79f5e1a300482d58ff7bf5b105e78baed6800",
+  "assinatura": "e05d5a0aa7a99b66a2ec0389a2a3a2dfa1425541832312641a95b22ca0964bde8eabe2cb74ab17dd5670f627ab095cbcef5b647e39b8135f4a0959f32afc0e0c",
   "jogo": ""
 }
