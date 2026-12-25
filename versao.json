@@ -1,18 +1,22 @@
 {
-  "versao": 21,
+  "versao": 22,
   "data": "2026-12-24",
   "novidades": [
-    "Craft em quatro etapas: Plano, Preço, Craft e Vender. O que fazer agora aparece no topo, sem rolar",
-    "O passo diz a ordem de uso: ative o omen, use o orbe, aperte F9 de novo",
-    "Menu mais curto: o meta fica em Ideias; bases e mods ficam em Consulta",
-    "Corrigido: o mesmo item podia ser anotado duas vezes no diário"
+    "Diga quanto você tem para gastar: o plano procura caber nesse valor e avisa quando o dinheiro costuma acabar antes",
+    "Botão Não quero usar: tira um orbe, omen ou essence do plano e refaz a conta",
+    "O lucro agora conta o que você recebe, não o preço do anúncio: 10% a menos, até o seu diário mostrar o desconto real",
+    "Busca pronta para colar no baú, em Vários itens: destaca os itens que valem avaliar",
+    "Lista do meta revista depois do patch 1.0.1, com a build de armadilhas",
+    "O aviso de jogo atualizado só aparece quando os dados de craft mudaram"
   ],
   "novidades_en": [
-    "Crafting in four steps: Plan, Price, Craft and Sell. What to do now shows at the top, no scrolling",
-    "Each step gives the order: activate the omen, use the orb, press F9 again",
-    "Shorter menu: the meta is under Ideas; bases and mods are under Lookup",
-    "Fixed: the same item could be added to the diary twice"
+    "Say how much you have to spend: the plan tries to fit it and warns you when the money tends to run out first",
+    "Don't use this button: takes an orb, omen or essence out of the plan and redoes the numbers",
+    "Profit now counts what you get, not the listing price: 10% less, until your diary shows the real discount",
+    "Ready-made stash search, under Several items: highlights the items worth checking",
+    "Meta list reviewed after patch 1.0.1, now with the trap build",
+    "The game updated warning only shows when crafting data changed"
   ],
-  "assinatura": "e05d5a0aa7a99b66a2ec0389a2a3a2dfa1425541832312641a95b22ca0964bde8eabe2cb74ab17dd5670f627ab095cbcef5b647e39b8135f4a0959f32afc0e0c",
+  "assinatura": "dc8e2900131f814aee89b563d29a3098961e951a99c4f8e04f614228c990f50c2177f23142f1187f9ea0b00904d02919e65fa7c248cf9bbf12f37edff834de0d",
   "jogo": "1.0.1.2.2"
 }
