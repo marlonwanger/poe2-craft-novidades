@@ -1,22 +1,18 @@
 {
-  "versao": 22,
-  "data": "2026-12-24",
+  "versao": 23,
+  "data": "2026-12-25",
   "novidades": [
-    "Diga quanto você tem para gastar: o plano procura caber nesse valor e avisa quando o dinheiro costuma acabar antes",
-    "Botão Não quero usar: tira um orbe, omen ou essence do plano e refaz a conta",
-    "O lucro agora conta o que você recebe, não o preço do anúncio: 10% a menos, até o seu diário mostrar o desconto real",
-    "Busca pronta para colar no baú, em Vários itens: destaca os itens que valem avaliar",
-    "Lista do meta revista depois do patch 1.0.1, com a build de armadilhas",
-    "O aviso de jogo atualizado só aparece quando os dados de craft mudaram"
+    "Craft em lote: diga quanto quer gastar e veja quantas bases comprar, quando parar e a chance de terminar no lucro. Fica no botão Fazer em lote, em Ideias, e na etapa Craft de um item.",
+    "Prospero's Coins: F8 em uma moeda diz se os guias a procuram, se o número saiu alto e abre o trade com a busca pronta. O preço que você anotar volta na próxima igual.",
+    "Lista de todos os efeitos das moedas na aba Consulta, com os procurados primeiro.",
+    "O app passa a ler modificadores em que o número vem com sinal de menos."
   ],
   "novidades_en": [
-    "Say how much you have to spend: the plan tries to fit it and warns you when the money tends to run out first",
-    "Don't use this button: takes an orb, omen or essence out of the plan and redoes the numbers",
-    "Profit now counts what you get, not the listing price: 10% less, until your diary shows the real discount",
-    "Ready-made stash search, under Several items: highlights the items worth checking",
-    "Meta list reviewed after patch 1.0.1, now with the trap build",
-    "The game updated warning only shows when crafting data changed"
+    "Batch craft: say how much you want to spend and see how many bases to buy, when to stop and your chance of ending in profit. It is under Make a batch, in Ideas, and in the Craft step of an item.",
+    "Prospero's Coins: F8 on a coin tells you if guides want it, if the roll is high, and opens the trade site with the search ready. The price you note comes back on the next one like it.",
+    "A list of every coin effect in the Lookup tab, with the ones in demand first.",
+    "The app now reads modifiers whose number comes with a minus sign."
   ],
-  "assinatura": "dc8e2900131f814aee89b563d29a3098961e951a99c4f8e04f614228c990f50c2177f23142f1187f9ea0b00904d02919e65fa7c248cf9bbf12f37edff834de0d",
+  "assinatura": "bb7b9de277c32d96ee1985756fb05a6b13a0f69b8e4aff067b3b056bef6b45bd14148aa6a96dc2b4d8e0f0e786c7a8fe67d0e859a3b097720002e8664c307306",
   "jogo": "1.0.1.2.2"
 }
