@@ -1,18 +1,16 @@
 {
-  "versao": 23,
+  "versao": 24,
   "data": "2026-12-25",
   "novidades": [
-    "Craft em lote: diga quanto quer gastar e veja quantas bases comprar, quando parar e a chance de terminar no lucro. Fica no botão Fazer em lote, em Ideias, e na etapa Craft de um item.",
-    "Prospero's Coins: F8 em uma moeda diz se os guias a procuram, se o número saiu alto e abre o trade com a busca pronta. O preço que você anotar volta na próxima igual.",
-    "Lista de todos os efeitos das moedas na aba Consulta, com os procurados primeiro.",
-    "O app passa a ler modificadores em que o número vem com sinal de menos."
+    "Começar este lote: aperte F9 em cada base limpa e o app soma o gasto, conta os prontos e diz se vale pegar outra base ou parar",
+    "O Diário compara o previsto do lote com o que aconteceu, e a conta muda com os preços e com as suas vendas",
+    "Aviso de anúncio parado, com sugestão de novo preço"
   ],
   "novidades_en": [
-    "Batch craft: say how much you want to spend and see how many bases to buy, when to stop and your chance of ending in profit. It is under Make a batch, in Ideas, and in the Craft step of an item.",
-    "Prospero's Coins: F8 on a coin tells you if guides want it, if the roll is high, and opens the trade site with the search ready. The price you note comes back on the next one like it.",
-    "A list of every coin effect in the Lookup tab, with the ones in demand first.",
-    "The app now reads modifiers whose number comes with a minus sign."
+    "Start this batch: press F9 on each clean base and the app adds up the cost, counts the finished items and says whether to take another base or stop",
+    "The Diary compares what was expected of the batch with what happened, and the estimate follows the prices and your sales",
+    "Warning for listings that aren't selling, with a suggested new price"
   ],
-  "assinatura": "bb7b9de277c32d96ee1985756fb05a6b13a0f69b8e4aff067b3b056bef6b45bd14148aa6a96dc2b4d8e0f0e786c7a8fe67d0e859a3b097720002e8664c307306",
+  "assinatura": "89cd5cfc773d64155c2154621eed6e4f649b325a009eef55e3bdec8ee01c64045ab8492820b95d8cade5c2d7e3ef5fa3f71d9a44ecc00bd7da96ba25b5fd2908",
   "jogo": "1.0.1.2.2"
 }
